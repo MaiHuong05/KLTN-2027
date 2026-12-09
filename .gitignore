@@ -11,6 +11,8 @@
 .vs/
 .idea/
 .vscode/
+.omc/
+.claude/
 
 # Visual Studio generated files
 *.csproj

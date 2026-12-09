@@ -1,0 +1,5 @@
+{
+  "name": "CatKnight.PlayModeTests",
+  "references": ["CatKnight.Runtime", "UnityEngine.UI", "Unity.InputSystem"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

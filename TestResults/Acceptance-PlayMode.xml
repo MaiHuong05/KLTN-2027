@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Failed(Child)" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-09 04:52:08Z" end-time="2026-12-09 04:52:10Z" duration="1.4057182">
+  <test-suite type="TestSuite" id="1012" name="datn" fullname="datn" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-09 04:52:08Z" end-time="2026-12-09 04:52:10Z" duration="1.405718" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1005" name="CatKnight.PlayModeTests.dll" fullname="D:/data/project/unity/KLTN-2027/Library/ScriptAssemblies/CatKnight.PlayModeTests.dll" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-09 04:52:08Z" end-time="2026-12-09 04:52:10Z" duration="1.399503" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="24656" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1006" name="CatKnight" fullname="CatKnight" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-09 04:52:08Z" end-time="2026-12-09 04:52:10Z" duration="1.398976" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1007" name="Tests" fullname="CatKnight.Tests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-09 04:52:08Z" end-time="2026-12-09 04:52:10Z" duration="1.398655" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1008" name="PlayMode" fullname="CatKnight.Tests.PlayMode" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-09 04:52:08Z" end-time="2026-12-09 04:52:10Z" duration="1.398270" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1001" name="ScreenFlowTests" fullname="CatKnight.Tests.PlayMode.ScreenFlowTests" classname="CatKnight.Tests.PlayMode.ScreenFlowTests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-09 04:52:08Z" end-time="2026-12-09 04:52:10Z" duration="1.396849" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1002" name="MenuSettingsAndExitPanelsRespondToButtons" fullname="CatKnight.Tests.PlayMode.ScreenFlowTests.MenuSettingsAndExitPanelsRespondToButtons" methodname="MenuSettingsAndExitPanelsRespondToButtons" classname="CatKnight.Tests.PlayMode.ScreenFlowTests" runstate="Runnable" seed="972909282" result="Passed" start-time="2026-12-09 04:52:08Z" end-time="2026-12-09 04:52:09Z" duration="0.473101" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1003" name="MenuStartLoadsStoryScene" fullname="CatKnight.Tests.PlayMode.ScreenFlowTests.MenuStartLoadsStoryScene" methodname="MenuStartLoadsStoryScene" classname="CatKnight.Tests.PlayMode.ScreenFlowTests" runstate="Runnable" seed="2076771574" result="Passed" start-time="2026-12-09 04:52:09Z" end-time="2026-12-09 04:52:09Z" duration="0.530476" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="StoryButtonsWorkAndMissingMapDoesNotTriggerLoading" fullname="CatKnight.Tests.PlayMode.ScreenFlowTests.StoryButtonsWorkAndMissingMapDoesNotTriggerLoading" methodname="StoryButtonsWorkAndMissingMapDoesNotTriggerLoading" classname="CatKnight.Tests.PlayMode.ScreenFlowTests" runstate="Runnable" seed="236452261" result="Failed" start-time="2026-12-09 04:52:09Z" end-time="2026-12-09 04:52:10Z" duration="0.382446" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  Expected: (1.00, 1.00, 1.00)
+  But was:  (0.38, 0.38, 0.38)
+]]></message>
+                  <stack-trace><![CDATA[at CatKnight.Tests.PlayMode.ScreenFlowTests+<StoryButtonsWorkAndMissingMapDoesNotTriggerLoading>d__3.MoveNext () [0x000c2] in D:\data\project\unity\KLTN-2027\Assets\Tests\PlayMode\ScreenFlowTests.cs:72
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@bd7f943e9647\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:44
+]]></stack-trace>
+                </failure>
+                <output><![CDATA[Saving results to: C:/Users/2311/AppData/LocalLow/DefaultCompany/datn\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

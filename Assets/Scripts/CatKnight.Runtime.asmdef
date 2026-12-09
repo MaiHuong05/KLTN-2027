@@ -1,0 +1,5 @@
+{
+  "name": "CatKnight.Runtime",
+  "rootNamespace": "CatKnight",
+  "references": ["UnityEngine.UI", "Unity.InputSystem"]
+}

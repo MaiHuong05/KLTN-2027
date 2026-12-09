@@ -1,0 +1,13 @@
+{
+  "name": "CatKnight.EditModeTests",
+  "rootNamespace": "CatKnight.Tests.EditMode",
+  "references": [
+    "CatKnight.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

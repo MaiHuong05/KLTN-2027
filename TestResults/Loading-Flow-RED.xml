@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Failed(Child)" total="4" passed="1" failed="3" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-09 14:34:32Z" end-time="2026-12-09 14:34:36Z" duration="3.8827705">
+  <test-suite type="TestSuite" id="1017" name="datn" fullname="datn" runstate="Runnable" testcasecount="7" result="Failed" site="Child" start-time="2026-12-09 14:34:32Z" end-time="2026-12-09 14:34:36Z" duration="3.882771" total="4" passed="1" failed="3" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1010" name="CatKnight.PlayModeTests.dll" fullname="D:/data/project/unity/KLTN-2027/Library/ScriptAssemblies/CatKnight.PlayModeTests.dll" runstate="Runnable" testcasecount="7" result="Failed" site="Child" start-time="2026-12-09 14:34:32Z" end-time="2026-12-09 14:34:36Z" duration="3.875957" total="4" passed="1" failed="3" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="20796" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1011" name="CatKnight" fullname="CatKnight" runstate="Runnable" testcasecount="7" result="Failed" site="Child" start-time="2026-12-09 14:34:32Z" end-time="2026-12-09 14:34:36Z" duration="3.875296" total="4" passed="1" failed="3" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1012" name="Tests" fullname="CatKnight.Tests" runstate="Runnable" testcasecount="7" result="Failed" site="Child" start-time="2026-12-09 14:34:32Z" end-time="2026-12-09 14:34:36Z" duration="3.874933" total="4" passed="1" failed="3" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1013" name="PlayMode" fullname="CatKnight.Tests.PlayMode" runstate="Runnable" testcasecount="7" result="Failed" site="Child" start-time="2026-12-09 14:34:32Z" end-time="2026-12-09 14:34:36Z" duration="3.874609" total="4" passed="1" failed="3" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1001" name="LoadingFlowTests" fullname="CatKnight.Tests.PlayMode.LoadingFlowTests" classname="CatKnight.Tests.PlayMode.LoadingFlowTests" runstate="Runnable" testcasecount="4" result="Failed" site="Child" start-time="2026-12-09 14:34:32Z" end-time="2026-12-09 14:34:36Z" duration="3.873470" total="4" passed="1" failed="3" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1005" name="BootstrapShowsLoadingThenOpensMenuWithOneService" fullname="CatKnight.Tests.PlayMode.LoadingFlowTests.BootstrapShowsLoadingThenOpensMenuWithOneService" methodname="BootstrapShowsLoadingThenOpensMenuWithOneService" classname="CatKnight.Tests.PlayMode.LoadingFlowTests" runstate="Runnable" seed="659778973" result="Failed" start-time="2026-12-09 14:34:32Z" end-time="2026-12-09 14:34:34Z" duration="1.943006" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  Bootstrap must be registered first.
+  Expected: True
+  But was:  False
+]]></message>
+                  <stack-trace><![CDATA[at CatKnight.Tests.PlayMode.LoadingFlowTests+<BootstrapShowsLoadingThenOpensMenuWithOneService>d__5.MoveNext () [0x0004c] in D:\data\project\unity\KLTN-2027\Assets\Tests\PlayMode\LoadingFlowTests.cs:99
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@bd7f943e9647\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:44
+]]></stack-trace>
+                </failure>
+              </test-case>
+              <test-case id="1003" name="EmptyTipsHideBothLabelsAndLoadingDoesNotClaimCompletion" fullname="CatKnight.Tests.PlayMode.LoadingFlowTests.EmptyTipsHideBothLabelsAndLoadingDoesNotClaimCompletion" methodname="EmptyTipsHideBothLabelsAndLoadingDoesNotClaimCompletion" classname="CatKnight.Tests.PlayMode.LoadingFlowTests" runstate="Runnable" seed="1179438469" result="Failed" label="Error" start-time="2026-12-09 14:34:34Z" end-time="2026-12-09 14:34:34Z" duration="0.186828" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+                  <stack-trace><![CDATA[  at CatKnight.Tests.PlayMode.LoadingFlowTests+<EmptyTipsHideBothLabelsAndLoadingDoesNotClaimCompletion>d__3.MoveNext () [0x0004d] in D:\data\project\unity\KLTN-2027\Assets\Tests\PlayMode\LoadingFlowTests.cs:67 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@bd7f943e9647\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:44 ]]></stack-trace>
+                </failure>
+              </test-case>
+              <test-case id="1002" name="PortalAnimatesDuringPauseAndTipStaysStableUntilHidden" fullname="CatKnight.Tests.PlayMode.LoadingFlowTests.PortalAnimatesDuringPauseAndTipStaysStableUntilHidden" methodname="PortalAnimatesDuringPauseAndTipStaysStableUntilHidden" classname="CatKnight.Tests.PlayMode.LoadingFlowTests" runstate="Runnable" seed="569017072" result="Failed" start-time="2026-12-09 14:34:34Z" end-time="2026-12-09 14:34:35Z" duration="0.176981" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  Loading prefab needs a Portal image.
+  Expected: not null
+  But was:  null
+]]></message>
+                  <stack-trace><![CDATA[at CatKnight.Tests.PlayMode.LoadingFlowTests+<PortalAnimatesDuringPauseAndTipStaysStableUntilHidden>d__2.MoveNext () [0x0009a] in D:\data\project\unity\KLTN-2027\Assets\Tests\PlayMode\LoadingFlowTests.cs:41
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@bd7f943e9647\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:44
+]]></stack-trace>
+                </failure>
+              </test-case>
+              <test-case id="1004" name="SceneTransitionShowsOverlayBeforeActivationAndRejectsDoubleLoad" fullname="CatKnight.Tests.PlayMode.LoadingFlowTests.SceneTransitionShowsOverlayBeforeActivationAndRejectsDoubleLoad" methodname="SceneTransitionShowsOverlayBeforeActivationAndRejectsDoubleLoad" classname="CatKnight.Tests.PlayMode.LoadingFlowTests" runstate="Runnable" seed="263748350" result="Passed" start-time="2026-12-09 14:34:35Z" end-time="2026-12-09 14:34:36Z" duration="1.554900" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/2311/AppData/LocalLow/DefaultCompany/datn\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
