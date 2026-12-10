@@ -1,5 +1,5 @@
+using TMPro;
 using UnityEngine;
-using UnityEngine.UI;
 
 namespace CatKnight.Loading
 {
@@ -7,7 +7,7 @@ namespace CatKnight.Loading
     {
         [SerializeField, Min(0f)] private float minimumSeconds = 2f;
         [SerializeField, TextArea(4, 10)] private string tipLines;
-        [SerializeField] private Text tipLabel;
+        [SerializeField] private TextMeshProUGUI tipLabel;
 
         public float MinimumSeconds => Mathf.Max(0f, minimumSeconds);
         public string CurrentTip => tipLabel == null ? string.Empty : tipLabel.text;
