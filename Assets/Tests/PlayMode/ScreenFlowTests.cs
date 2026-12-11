@@ -35,12 +35,12 @@ namespace CatKnight.Tests.PlayMode
             var exit = FindSceneObject("ConfirmExit");
             Assert.IsFalse(audio.activeSelf);
             Assert.IsFalse(exit.activeSelf);
-            menu.OpenAudio();
+            FindSceneObject("btn_setting").GetComponent<Button>().onClick.Invoke();
             Assert.IsTrue(audio.activeSelf);
             Assert.IsFalse(controls.interactable);
             menu.CloseAudio();
             Assert.IsFalse(audio.activeSelf);
-            menu.OpenExit();
+            FindSceneObject("btn_exit").GetComponent<Button>().onClick.Invoke();
             Assert.IsTrue(exit.activeSelf);
             menu.CancelExit();
             Assert.IsFalse(exit.activeSelf);
@@ -50,9 +50,12 @@ namespace CatKnight.Tests.PlayMode
         [UnityTest]
         public IEnumerator MenuStartLoadsStoryScene()
         {
-            yield return SceneManager.LoadSceneAsync("MainMenu");
-            yield return null;
-            Object.FindFirstObjectByType<MainMenuController>().StartStory();
+            yield return SceneManager.LoadSceneAsync("Bootstrap");
+            var menuDeadline = Time.realtimeSinceStartup + 15f;
+            while (SceneManager.GetActiveScene().name != "MainMenu" && Time.realtimeSinceStartup < menuDeadline)
+                yield return null;
+            Assert.AreEqual("MainMenu", SceneManager.GetActiveScene().name);
+            FindSceneObject("btn_play").GetComponent<Button>().onClick.Invoke();
             var deadline = Time.realtimeSinceStartup + 15f;
             while (SceneManager.GetActiveScene().name != "StoryIntro" && Time.realtimeSinceStartup < deadline)
                 yield return null;
