@@ -1,0 +1,47 @@
+VBCSCompilerServerWatchdog: watching VBCSCompiler (PID 4888)
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.26f1 (de8167e7440c) revision 14582119'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-2311" at "2026-12-13T00:56:06.4856839Z"
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 16087 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-13T00:56:06Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 13284, path: "C:/Program Files/Unity/Hub/Editor/6000.0.85f2/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              b5d8bdbc18c34818835468fab4fe8ac5
+  Correlation Id:          d5db91f4cdc86caf921671c26201bdc8
+  External correlation Id: 3024736602324268678
+  Machine Id:              XMOLzogssRl+IYtLuVAyPcWg+O4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-2311" (connect: 0.00s, validation: 0.01s, handshake: 0.22s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-2311-notifications" at "2026-12-13T00:56:06.7177679Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968301765457-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.02
+[Licensing::Module] Licensing Background thread has ended after 0.28s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Unity.exe
+-batchmode
+-nographics
+-projectPath
+d:\data\project\unity\KLTN-2027
+-runTests
+-testPlatform
+playmode
+-testFilter
+CatKnight.Tests.PlayMode.StoryIntroPlaybackTests.SceneUsesDesignedV2WithSingleActiveController
+-testResults
+d:\data\project\unity\KLTN-2027\TestResults\Background-RED.xml
+-logFile
+d:\data\project\unity\KLTN-2027\TestResults\Background-RED.log
+Successfully changed project path to: d:\data\project\unity\KLTN-2027
+D:/data/project/unity/KLTN-2027
+Exiting without the bug reporter. Application will terminate with return code 1

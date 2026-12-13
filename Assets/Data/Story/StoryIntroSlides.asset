@@ -12,11 +12,38 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fed9c041f73f3c947931d41c003ed38c, type: 3}
   m_Name: StoryIntroSlides
   m_EditorClassIdentifier: CatKnight.Runtime::CatKnight.Story.StoryIntroSlides
-  images:
-  - {fileID: 7497219555485708908, guid: ff8cd29bc21b0ac46b32cbfc0c2f1a67, type: 3}
-  - {fileID: -9169338680133524384, guid: 1cf4f0c7ed3eba940bd964174c3e35ca, type: 3}
-  - {fileID: -3609238351700962738, guid: d721b319f37295f40ae865fd9b510ede, type: 3}
-  - {fileID: -6483178601494402144, guid: 862c7e595d9bdb84798e463e8fe65449, type: 3}
-  - {fileID: 5189230116510236812, guid: 02f4bee96be02d54ba801959b3983eb6, type: 3}
+  pages:
+  - background: {fileID: 7497219555485708908, guid: ff8cd29bc21b0ac46b32cbfc0c2f1a67, type: 3}
+    content: "Kh\xF4ng ph\u1EA3i v\xEC danh v\u1ECDng, c\u0169ng ch\u1EB3ng b\u1EADn
+      t\xE2m \u0111\u1EBFn l\u1EDDi h\u1EE9a\nh\u1EB9n m\u01A1 h\u1ED3 ... B\u1EA3n
+      n\u0103ng c\u1EE7a m\u1ED9t hi\u1EC7p s\u0129 m\xE1ch b\u1EA3o Mochi\nr\u1EB1ng
+      c\u1EADu kh\xF4ng th\u1EC3 l\xE0m ng\u01A1."
+    time: 5
+  - background: {fileID: -9169338680133524384, guid: 1cf4f0c7ed3eba940bd964174c3e35ca, type: 3}
+    content: "Kh\xF4ng ph\u1EA3i v\xEC danh v\u1ECDng, c\u0169ng ch\u1EB3ng b\u1EADn
+      t\xE2m \u0111\u1EBFn l\u1EDDi h\u1EE9a\nh\u1EB9n m\u01A1 h\u1ED3 ... B\u1EA3n
+      n\u0103ng c\u1EE7a m\u1ED9t hi\u1EC7p s\u0129 m\xE1ch b\u1EA3o Mochi\nr\u1EB1ng
+      c\u1EADu kh\xF4ng th\u1EC3 l\xE0m ng\u01A1."
+    time: 5
+  - background: {fileID: -3609238351700962738, guid: d721b319f37295f40ae865fd9b510ede, type: 3}
+    content: "Kh\xF4ng ph\u1EA3i v\xEC danh v\u1ECDng, c\u0169ng ch\u1EB3ng b\u1EADn
+      t\xE2m \u0111\u1EBFn l\u1EDDi h\u1EE9a\nh\u1EB9n m\u01A1 h\u1ED3 ... B\u1EA3n
+      n\u0103ng c\u1EE7a m\u1ED9t hi\u1EC7p s\u0129 m\xE1ch b\u1EA3o Mochi\nr\u1EB1ng
+      c\u1EADu kh\xF4ng th\u1EC3 l\xE0m ng\u01A1."
+    time: 5
+  - background: {fileID: -6483178601494402144, guid: 862c7e595d9bdb84798e463e8fe65449, type: 3}
+    content: "Kh\xF4ng ph\u1EA3i v\xEC danh v\u1ECDng, c\u0169ng ch\u1EB3ng b\u1EADn
+      t\xE2m \u0111\u1EBFn l\u1EDDi h\u1EE9a\nh\u1EB9n m\u01A1 h\u1ED3 ... B\u1EA3n
+      n\u0103ng c\u1EE7a m\u1ED9t hi\u1EC7p s\u0129 m\xE1ch b\u1EA3o Mochi\nr\u1EB1ng
+      c\u1EADu kh\xF4ng th\u1EC3 l\xE0m ng\u01A1."
+    time: 5
+  - background: {fileID: 5189230116510236812, guid: 02f4bee96be02d54ba801959b3983eb6, type: 3}
+    content: "Kh\xF4ng ph\u1EA3i v\xEC danh v\u1ECDng, c\u0169ng ch\u1EB3ng b\u1EADn
+      t\xE2m \u0111\u1EBFn l\u1EDDi h\u1EE9a\nh\u1EB9n m\u01A1 h\u1ED3 ... B\u1EA3n
+      n\u0103ng c\u1EE7a m\u1ED9t hi\u1EC7p s\u0129 m\xE1ch b\u1EA3o Mochi\nr\u1EB1ng
+      c\u1EADu kh\xF4ng th\u1EC3 l\xE0m ng\u01A1."
+    time: 5
+  autoAdvance: 0
   fadeSeconds: 0.3
   mapScene: 
+  images: []

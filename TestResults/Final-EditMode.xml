@@ -1,52 +1,124 @@
 <?xml version="1.0" encoding="utf-8"?>
-<test-run id="2" testcasecount="5" result="Passed" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-09 04:47:13Z" end-time="2026-12-09 04:47:14Z" duration="0.0419811">
-  <test-suite type="TestSuite" id="1000" name="datn" fullname="datn" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-09 04:47:13Z" end-time="2026-12-09 04:47:14Z" duration="0.041981" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+<test-run id="2" testcasecount="16" result="Passed" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.0424264">
+  <test-suite type="TestSuite" id="1000" name="datn" fullname="datn" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.042426" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
     <properties>
       <property name="platform" value="EditMode" />
     </properties>
-    <test-suite type="Assembly" id="1008" name="CatKnight.EditModeTests.dll" fullname="D:/data/project/unity/KLTN-2027/Library/ScriptAssemblies/CatKnight.EditModeTests.dll" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-09 04:47:13Z" end-time="2026-12-09 04:47:14Z" duration="0.033967" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <test-suite type="Assembly" id="1021" name="CatKnight.EditModeTests.dll" fullname="D:/data/project/unity/KLTN-2027/Library/ScriptAssemblies/CatKnight.EditModeTests.dll" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.036515" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
       <properties>
-        <property name="_PID" value="11008" />
+        <property name="_PID" value="16696" />
         <property name="_APPDOMAIN" value="Unity Child Domain" />
         <property name="platform" value="EditMode" />
         <property name="EditorOnly" value="True" />
       </properties>
-      <test-suite type="TestSuite" id="1009" name="CatKnight" fullname="CatKnight" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-09 04:47:13Z" end-time="2026-12-09 04:47:14Z" duration="0.033399" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <test-suite type="TestSuite" id="1022" name="CatKnight" fullname="CatKnight" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.035778" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
         <properties />
-        <test-suite type="TestSuite" id="1010" name="Tests" fullname="CatKnight.Tests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-09 04:47:13Z" end-time="2026-12-09 04:47:14Z" duration="0.033148" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <test-suite type="TestSuite" id="1023" name="Tests" fullname="CatKnight.Tests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.035471" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
           <properties />
-          <test-suite type="TestSuite" id="1011" name="EditMode" fullname="CatKnight.Tests.EditMode" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-09 04:47:13Z" end-time="2026-12-09 04:47:14Z" duration="0.032862" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestSuite" id="1024" name="EditMode" fullname="CatKnight.Tests.EditMode" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.035135" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-suite type="TestFixture" id="1001" name="SceneTransitionServiceTests" fullname="CatKnight.Tests.EditMode.SceneTransitionServiceTests" classname="CatKnight.Tests.EditMode.SceneTransitionServiceTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-09 04:47:13Z" end-time="2026-12-09 04:47:14Z" duration="0.028726" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="TestFixture" id="1001" name="LoadingTests" fullname="CatKnight.Tests.EditMode.LoadingTests" classname="CatKnight.Tests.EditMode.LoadingTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.026496" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1002" name="MissingMapDoesNotInvokeLoaderAndReturnsActionableMessage" fullname="CatKnight.Tests.EditMode.SceneTransitionServiceTests.MissingMapDoesNotInvokeLoaderAndReturnsActionableMessage" methodname="MissingMapDoesNotInvokeLoaderAndReturnsActionableMessage" classname="CatKnight.Tests.EditMode.SceneTransitionServiceTests" runstate="Runnable" seed="1537859224" result="Passed" start-time="2026-12-09 04:47:14Z" end-time="2026-12-09 04:47:14Z" duration="0.012804" asserts="0">
+              <test-case id="1007" name="EmptyFrameSequenceRemainsSafe" fullname="CatKnight.Tests.EditMode.LoadingTests.EmptyFrameSequenceRemainsSafe" methodname="EmptyFrameSequenceRemainsSafe" classname="CatKnight.Tests.EditMode.LoadingTests" runstate="Runnable" seed="1843583442" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.011481" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1003" name="RepeatedRequestsWhileLoadingOnlyLoadOnce" fullname="CatKnight.Tests.EditMode.SceneTransitionServiceTests.RepeatedRequestsWhileLoadingOnlyLoadOnce" methodname="RepeatedRequestsWhileLoadingOnlyLoadOnce" classname="CatKnight.Tests.EditMode.SceneTransitionServiceTests" runstate="Runnable" seed="1410379495" result="Passed" start-time="2026-12-09 04:47:14Z" end-time="2026-12-09 04:47:14Z" duration="0.000830" asserts="0">
+              <test-case id="1006" name="FrameSequenceLoopsInOrder" fullname="CatKnight.Tests.EditMode.LoadingTests.FrameSequenceLoopsInOrder" methodname="FrameSequenceLoopsInOrder" classname="CatKnight.Tests.EditMode.LoadingTests" runstate="Runnable" seed="371978535" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.000219" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="TipSelectorDoesNotRepeatPreviousWhenAlternativesExist" fullname="CatKnight.Tests.EditMode.LoadingTests.TipSelectorDoesNotRepeatPreviousWhenAlternativesExist" methodname="TipSelectorDoesNotRepeatPreviousWhenAlternativesExist" classname="CatKnight.Tests.EditMode.LoadingTests" runstate="Runnable" seed="527610671" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.000555" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1002" name="TipSelectorIgnoresBlankEntries" fullname="CatKnight.Tests.EditMode.LoadingTests.TipSelectorIgnoresBlankEntries" methodname="TipSelectorIgnoresBlankEntries" classname="CatKnight.Tests.EditMode.LoadingTests" runstate="Runnable" seed="1185128933" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.000161" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1003" name="TipSelectorReadsOneRandomNonBlankLineFromMultilineText" fullname="CatKnight.Tests.EditMode.LoadingTests.TipSelectorReadsOneRandomNonBlankLineFromMultilineText" methodname="TipSelectorReadsOneRandomNonBlankLineFromMultilineText" classname="CatKnight.Tests.EditMode.LoadingTests" runstate="Runnable" seed="1355299109" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.001437" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1005" name="TipSelectorReturnsEmptyForMissingTips" fullname="CatKnight.Tests.EditMode.LoadingTests.TipSelectorReturnsEmptyForMissingTips" methodname="TipSelectorReturnsEmptyForMissingTips" classname="CatKnight.Tests.EditMode.LoadingTests" runstate="Runnable" seed="1285373762" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.000185" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
             </test-suite>
-            <test-suite type="TestFixture" id="1004" name="StoryNavigationTests" fullname="CatKnight.Tests.EditMode.StoryNavigationTests" classname="CatKnight.Tests.EditMode.StoryNavigationTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-09 04:47:14Z" end-time="2026-12-09 04:47:14Z" duration="0.002400" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="TestFixture" id="1008" name="SceneTransitionServiceTests" fullname="CatKnight.Tests.EditMode.SceneTransitionServiceTests" classname="CatKnight.Tests.EditMode.SceneTransitionServiceTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.002307" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1007" name="EmptyListDisablesImageNavigationButRetainsSkip" fullname="CatKnight.Tests.EditMode.StoryNavigationTests.EmptyListDisablesImageNavigationButRetainsSkip" methodname="EmptyListDisablesImageNavigationButRetainsSkip" classname="CatKnight.Tests.EditMode.StoryNavigationTests" runstate="Runnable" seed="461326554" result="Passed" start-time="2026-12-09 04:47:14Z" end-time="2026-12-09 04:47:14Z" duration="0.000392" asserts="0">
+              <test-case id="1009" name="MissingMapDoesNotInvokeLoaderAndReturnsActionableMessage" fullname="CatKnight.Tests.EditMode.SceneTransitionServiceTests.MissingMapDoesNotInvokeLoaderAndReturnsActionableMessage" methodname="MissingMapDoesNotInvokeLoaderAndReturnsActionableMessage" classname="CatKnight.Tests.EditMode.SceneTransitionServiceTests" runstate="Runnable" seed="1623279734" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.001056" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1006" name="NavigationNeverMovesOutOfRangeOrMutatesEarlierState" fullname="CatKnight.Tests.EditMode.StoryNavigationTests.NavigationNeverMovesOutOfRangeOrMutatesEarlierState" methodname="NavigationNeverMovesOutOfRangeOrMutatesEarlierState" classname="CatKnight.Tests.EditMode.StoryNavigationTests" runstate="Runnable" seed="743709404" result="Passed" start-time="2026-12-09 04:47:14Z" end-time="2026-12-09 04:47:14Z" duration="0.000377" asserts="0">
+              <test-case id="1010" name="RepeatedRequestsWhileLoadingOnlyLoadOnce" fullname="CatKnight.Tests.EditMode.SceneTransitionServiceTests.RepeatedRequestsWhileLoadingOnlyLoadOnce" methodname="RepeatedRequestsWhileLoadingOnlyLoadOnce" classname="CatKnight.Tests.EditMode.SceneTransitionServiceTests" runstate="Runnable" seed="1388323241" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.000302" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1005" name="SingleImageIsBothFirstAndLast" fullname="CatKnight.Tests.EditMode.StoryNavigationTests.SingleImageIsBothFirstAndLast" methodname="SingleImageIsBothFirstAndLast" classname="CatKnight.Tests.EditMode.StoryNavigationTests" runstate="Runnable" seed="281047962" result="Passed" start-time="2026-12-09 04:47:14Z" end-time="2026-12-09 04:47:14Z" duration="0.000184" asserts="0">
+            </test-suite>
+            <test-suite type="TestFixture" id="1011" name="StoryNavigationTests" fullname="CatKnight.Tests.EditMode.StoryNavigationTests" classname="CatKnight.Tests.EditMode.StoryNavigationTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.001642" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1014" name="EmptyListDisablesImageNavigationButRetainsSkip" fullname="CatKnight.Tests.EditMode.StoryNavigationTests.EmptyListDisablesImageNavigationButRetainsSkip" methodname="EmptyListDisablesImageNavigationButRetainsSkip" classname="CatKnight.Tests.EditMode.StoryNavigationTests" runstate="Runnable" seed="179306138" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.000427" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1013" name="NavigationNeverMovesOutOfRangeOrMutatesEarlierState" fullname="CatKnight.Tests.EditMode.StoryNavigationTests.NavigationNeverMovesOutOfRangeOrMutatesEarlierState" methodname="NavigationNeverMovesOutOfRangeOrMutatesEarlierState" classname="CatKnight.Tests.EditMode.StoryNavigationTests" runstate="Runnable" seed="1328134593" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.000357" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1012" name="SingleImageIsBothFirstAndLast" fullname="CatKnight.Tests.EditMode.StoryNavigationTests.SingleImageIsBothFirstAndLast" methodname="SingleImageIsBothFirstAndLast" classname="CatKnight.Tests.EditMode.StoryNavigationTests" runstate="Runnable" seed="1334176766" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.000149" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1015" name="StoryPlaybackTests" fullname="CatKnight.Tests.EditMode.StoryPlaybackTests" classname="CatKnight.Tests.EditMode.StoryPlaybackTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.003061" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1016" name="AutoAdvanceOffCompletesTextAndKeepsCurrentPage" fullname="CatKnight.Tests.EditMode.StoryPlaybackTests.AutoAdvanceOffCompletesTextAndKeepsCurrentPage" methodname="AutoAdvanceOffCompletesTextAndKeepsCurrentPage" classname="CatKnight.Tests.EditMode.StoryPlaybackTests" runstate="Runnable" seed="375102210" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.001136" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1017" name="AutoAdvanceOnMovesExactlyOnceAtPageDeadline" fullname="CatKnight.Tests.EditMode.StoryPlaybackTests.AutoAdvanceOnMovesExactlyOnceAtPageDeadline" methodname="AutoAdvanceOnMovesExactlyOnceAtPageDeadline" classname="CatKnight.Tests.EditMode.StoryPlaybackTests" runstate="Runnable" seed="505638724" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.000275" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1020" name="EmptyAndZeroDurationPagesRemainBounded" fullname="CatKnight.Tests.EditMode.StoryPlaybackTests.EmptyAndZeroDurationPagesRemainBounded" methodname="EmptyAndZeroDurationPagesRemainBounded" classname="CatKnight.Tests.EditMode.StoryPlaybackTests" runstate="Runnable" seed="1887696101" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.000204" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1018" name="NextImmediatelyStartsNextPageWhileTextIsTyping" fullname="CatKnight.Tests.EditMode.StoryPlaybackTests.NextImmediatelyStartsNextPageWhileTextIsTyping" methodname="NextImmediatelyStartsNextPageWhileTextIsTyping" classname="CatKnight.Tests.EditMode.StoryPlaybackTests" runstate="Runnable" seed="1773381466" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.000140" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1019" name="PreviousRestartsPreviousPageFromZero" fullname="CatKnight.Tests.EditMode.StoryPlaybackTests.PreviousRestartsPreviousPageFromZero" methodname="PreviousRestartsPreviousPageFromZero" classname="CatKnight.Tests.EditMode.StoryPlaybackTests" runstate="Runnable" seed="436704730" result="Passed" start-time="2026-12-12 02:23:46Z" end-time="2026-12-12 02:23:46Z" duration="0.000170" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />

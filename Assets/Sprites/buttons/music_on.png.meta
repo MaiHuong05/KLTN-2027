@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: b9163aa4d2014744587c37e02f1e8e96
+guid: 680d593ebcba2f943bd96ec437d7d03c
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7861293705206108102
-    second: btn_sound-off_0
+      213: 4894364501582888087
+    second: music_on_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: btn_sound-off_0
+      name: music_on_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 101
-        height: 87
+        x: 15
+        y: 16
+        width: 570
+        height: 569
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6cf03d559fce81d60800000000000000
-      internalID: 7861293705206108102
+      spriteID: 79c312e25964ce340800000000000000
+      internalID: 4894364501582888087
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      btn_sound-off_0: 7861293705206108102
+      music_on_0: 4894364501582888087
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

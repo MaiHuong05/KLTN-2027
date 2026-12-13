@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Failed(Child)" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 01:10:51Z" end-time="2026-12-13 01:10:52Z" duration="0.637601">
+  <test-suite type="TestSuite" id="1025" name="datn" fullname="datn" runstate="Runnable" testcasecount="14" result="Failed" site="Child" start-time="2026-12-13 01:10:51Z" end-time="2026-12-13 01:10:52Z" duration="0.637601" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1018" name="CatKnight.PlayModeTests.dll" fullname="D:/data/project/unity/KLTN-2027/.claude/background-qa/Library/ScriptAssemblies/CatKnight.PlayModeTests.dll" runstate="Runnable" testcasecount="14" result="Failed" site="Child" start-time="2026-12-13 01:10:51Z" end-time="2026-12-13 01:10:52Z" duration="0.630146" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="9192" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1019" name="CatKnight" fullname="CatKnight" runstate="Runnable" testcasecount="14" result="Failed" site="Child" start-time="2026-12-13 01:10:51Z" end-time="2026-12-13 01:10:52Z" duration="0.629058" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1020" name="Tests" fullname="CatKnight.Tests" runstate="Runnable" testcasecount="14" result="Failed" site="Child" start-time="2026-12-13 01:10:51Z" end-time="2026-12-13 01:10:52Z" duration="0.628400" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1021" name="PlayMode" fullname="CatKnight.Tests.PlayMode" runstate="Runnable" testcasecount="14" result="Failed" site="Child" start-time="2026-12-13 01:10:51Z" end-time="2026-12-13 01:10:52Z" duration="0.627738" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1012" name="StoryIntroPlaybackTests" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" testcasecount="5" result="Failed" site="Child" start-time="2026-12-13 01:10:51Z" end-time="2026-12-13 01:10:52Z" duration="0.625721" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1014" name="BackgroundCoversCanvasWhenPageSpriteRatioChanges" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests.BackgroundCoversCanvasWhenPageSpriteRatioChanges" methodname="BackgroundCoversCanvasWhenPageSpriteRatioChanges" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" seed="2060705608" result="Failed" label="Error" start-time="2026-12-13 01:10:51Z" end-time="2026-12-13 01:10:52Z" duration="0.609296" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+                  <stack-trace><![CDATA[  at CatKnight.Tests.PlayMode.StoryIntroPlaybackTests+<BackgroundCoversCanvasWhenPageSpriteRatioChanges>d__3.MoveNext () [0x000d4] in D:\data\project\unity\KLTN-2027\.claude\background-qa\Assets\Tests\PlayMode\StoryIntroPlaybackTests.cs:74 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@bd7f943e9647\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:44 ]]></stack-trace>
+                </failure>
+                <output><![CDATA[Trang chưa có nội dung khung chat.
+Saving results to: C:/Users/2311/AppData/LocalLow/DefaultCompany/datn\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

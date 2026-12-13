@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Passed" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-12 02:21:49Z" end-time="2026-12-12 02:21:54Z" duration="4.3287858">
+  <test-suite type="TestSuite" id="1024" name="datn" fullname="datn" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-12 02:21:49Z" end-time="2026-12-12 02:21:54Z" duration="4.328786" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1017" name="CatKnight.PlayModeTests.dll" fullname="D:/data/project/unity/KLTN-2027/Library/ScriptAssemblies/CatKnight.PlayModeTests.dll" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-12 02:21:49Z" end-time="2026-12-12 02:21:54Z" duration="4.318085" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="19148" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1018" name="CatKnight" fullname="CatKnight" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-12 02:21:49Z" end-time="2026-12-12 02:21:54Z" duration="4.317065" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1019" name="Tests" fullname="CatKnight.Tests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-12 02:21:49Z" end-time="2026-12-12 02:21:54Z" duration="4.316413" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1020" name="PlayMode" fullname="CatKnight.Tests.PlayMode" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-12 02:21:49Z" end-time="2026-12-12 02:21:54Z" duration="4.315792" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1012" name="StoryIntroPlaybackTests" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-12 02:21:49Z" end-time="2026-12-12 02:21:54Z" duration="4.313844" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1015" name="AutoAdvancesAndHoldsLastPageEvenWhenTimeScaleIsZero" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests.AutoAdvancesAndHoldsLastPageEvenWhenTimeScaleIsZero" methodname="AutoAdvancesAndHoldsLastPageEvenWhenTimeScaleIsZero" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" seed="213446582" result="Passed" start-time="2026-12-12 02:21:49Z" end-time="2026-12-12 02:21:50Z" duration="0.927635" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1014" name="ManualPagesTypeTextHoldAndNavigateImmediately" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests.ManualPagesTypeTextHoldAndNavigateImmediately" methodname="ManualPagesTypeTextHoldAndNavigateImmediately" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" seed="1832206903" result="Passed" start-time="2026-12-12 02:21:50Z" end-time="2026-12-12 02:21:51Z" duration="0.939504" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1013" name="SceneUsesDesignedV2WithSingleActiveController" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests.SceneUsesDesignedV2WithSingleActiveController" methodname="SceneUsesDesignedV2WithSingleActiveController" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" seed="1561324792" result="Passed" start-time="2026-12-12 02:21:51Z" end-time="2026-12-12 02:21:51Z" duration="0.242905" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1016" name="SkipCanRetryMissingMapAndDeduplicatesAcceptedRequests" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests.SkipCanRetryMissingMapAndDeduplicatesAcceptedRequests" methodname="SkipCanRetryMissingMapAndDeduplicatesAcceptedRequests" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" seed="1747996637" result="Passed" start-time="2026-12-12 02:21:51Z" end-time="2026-12-12 02:21:54Z" duration="2.185783" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/2311/AppData/LocalLow/DefaultCompany/datn\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

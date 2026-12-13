@@ -997,23 +997,23 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4245040059190068933, guid: 89e05c6683a0539469c16f6ac86c16ed, type: 3}
+    - target: {fileID: 532477294343598042, guid: 89e05c6683a0539469c16f6ac86c16ed, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 4245040059190068933, guid: 89e05c6683a0539469c16f6ac86c16ed, type: 3}
+    - target: {fileID: 532477294343598042, guid: 89e05c6683a0539469c16f6ac86c16ed, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1479313740}
-    - target: {fileID: 4245040059190068933, guid: 89e05c6683a0539469c16f6ac86c16ed, type: 3}
+    - target: {fileID: 532477294343598042, guid: 89e05c6683a0539469c16f6ac86c16ed, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
-    - target: {fileID: 4245040059190068933, guid: 89e05c6683a0539469c16f6ac86c16ed, type: 3}
+    - target: {fileID: 532477294343598042, guid: 89e05c6683a0539469c16f6ac86c16ed, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: CloseAudio
       objectReference: {fileID: 0}
-    - target: {fileID: 4245040059190068933, guid: 89e05c6683a0539469c16f6ac86c16ed, type: 3}
+    - target: {fileID: 532477294343598042, guid: 89e05c6683a0539469c16f6ac86c16ed, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: CatKnight.UI.MainMenuController, CatKnight.Runtime
       objectReference: {fileID: 0}

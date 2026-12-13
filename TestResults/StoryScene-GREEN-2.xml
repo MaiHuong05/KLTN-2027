@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Failed(Child)" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-12 02:20:04Z" end-time="2026-12-12 02:20:07Z" duration="2.1460985">
+  <test-suite type="TestSuite" id="1024" name="datn" fullname="datn" runstate="Runnable" testcasecount="13" result="Failed" site="Child" start-time="2026-12-12 02:20:04Z" end-time="2026-12-12 02:20:07Z" duration="2.146099" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1017" name="CatKnight.PlayModeTests.dll" fullname="D:/data/project/unity/KLTN-2027/Library/ScriptAssemblies/CatKnight.PlayModeTests.dll" runstate="Runnable" testcasecount="13" result="Failed" site="Child" start-time="2026-12-12 02:20:04Z" end-time="2026-12-12 02:20:07Z" duration="2.138193" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="4860" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1018" name="CatKnight" fullname="CatKnight" runstate="Runnable" testcasecount="13" result="Failed" site="Child" start-time="2026-12-12 02:20:04Z" end-time="2026-12-12 02:20:07Z" duration="2.137286" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1019" name="Tests" fullname="CatKnight.Tests" runstate="Runnable" testcasecount="13" result="Failed" site="Child" start-time="2026-12-12 02:20:04Z" end-time="2026-12-12 02:20:07Z" duration="2.136743" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1020" name="PlayMode" fullname="CatKnight.Tests.PlayMode" runstate="Runnable" testcasecount="13" result="Failed" site="Child" start-time="2026-12-12 02:20:04Z" end-time="2026-12-12 02:20:07Z" duration="2.136204" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1012" name="StoryIntroPlaybackTests" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" testcasecount="4" result="Failed" site="Child" start-time="2026-12-12 02:20:04Z" end-time="2026-12-12 02:20:07Z" duration="2.134434" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1015" name="AutoAdvancesAndHoldsLastPageEvenWhenTimeScaleIsZero" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests.AutoAdvancesAndHoldsLastPageEvenWhenTimeScaleIsZero" methodname="AutoAdvancesAndHoldsLastPageEvenWhenTimeScaleIsZero" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" seed="1525267757" result="Passed" start-time="2026-12-12 02:20:04Z" end-time="2026-12-12 02:20:05Z" duration="0.837319" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1014" name="ManualPagesTypeTextHoldAndNavigateImmediately" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests.ManualPagesTypeTextHoldAndNavigateImmediately" methodname="ManualPagesTypeTextHoldAndNavigateImmediately" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" seed="1269647939" result="Passed" start-time="2026-12-12 02:20:05Z" end-time="2026-12-12 02:20:06Z" duration="0.894808" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1013" name="SceneUsesDesignedV2WithSingleActiveController" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests.SceneUsesDesignedV2WithSingleActiveController" methodname="SceneUsesDesignedV2WithSingleActiveController" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" seed="2004536291" result="Passed" start-time="2026-12-12 02:20:06Z" end-time="2026-12-12 02:20:06Z" duration="0.191308" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1016" name="SkipCanRetryMissingMapAndDeduplicatesAcceptedRequests" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests.SkipCanRetryMissingMapAndDeduplicatesAcceptedRequests" methodname="SkipCanRetryMissingMapAndDeduplicatesAcceptedRequests" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" seed="147389919" result="Failed" label="Error" start-time="2026-12-12 02:20:06Z" end-time="2026-12-12 02:20:07Z" duration="0.197551" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[System.Reflection.TargetException : Non-static field requires a target]]></message>
+                  <stack-trace><![CDATA[  at System.Reflection.RuntimeFieldInfo.GetValue (System.Object obj) [0x0000b] in <d49d4cb128564ee1b54a84338c98d353>:0 
+  at CatKnight.Tests.PlayMode.StoryIntroPlaybackTests+<SkipCanRetryMissingMapAndDeduplicatesAcceptedRequests>d__5.MoveNext () [0x00098] in D:\data\project\unity\KLTN-2027\Assets\Tests\PlayMode\StoryIntroPlaybackTests.cs:102 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@bd7f943e9647\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:44 ]]></stack-trace>
+                </failure>
+                <output><![CDATA[Saving results to: C:/Users/2311/AppData/LocalLow/DefaultCompany/datn\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

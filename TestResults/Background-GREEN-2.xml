@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Passed" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 01:19:25Z" end-time="2026-12-13 01:19:25Z" duration="0.646443">
+  <test-suite type="TestSuite" id="1025" name="datn" fullname="datn" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-13 01:19:25Z" end-time="2026-12-13 01:19:25Z" duration="0.646443" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1018" name="CatKnight.PlayModeTests.dll" fullname="D:/data/project/unity/KLTN-2027/.claude/background-qa/Library/ScriptAssemblies/CatKnight.PlayModeTests.dll" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-13 01:19:25Z" end-time="2026-12-13 01:19:25Z" duration="0.638024" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="6696" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1019" name="CatKnight" fullname="CatKnight" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-13 01:19:25Z" end-time="2026-12-13 01:19:25Z" duration="0.636781" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1020" name="Tests" fullname="CatKnight.Tests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-13 01:19:25Z" end-time="2026-12-13 01:19:25Z" duration="0.636194" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1021" name="PlayMode" fullname="CatKnight.Tests.PlayMode" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-13 01:19:25Z" end-time="2026-12-13 01:19:25Z" duration="0.635663" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1012" name="StoryIntroPlaybackTests" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-13 01:19:25Z" end-time="2026-12-13 01:19:25Z" duration="0.634059" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1014" name="BackgroundCoversCanvasWhenPageSpriteRatioChanges" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests.BackgroundCoversCanvasWhenPageSpriteRatioChanges" methodname="BackgroundCoversCanvasWhenPageSpriteRatioChanges" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" seed="1785333701" result="Passed" start-time="2026-12-13 01:19:25Z" end-time="2026-12-13 01:19:25Z" duration="0.421314" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Trang chưa có nội dung khung chat.
+]]></output>
+              </test-case>
+              <test-case id="1013" name="SceneUsesDesignedV2WithSingleActiveController" fullname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests.SceneUsesDesignedV2WithSingleActiveController" methodname="SceneUsesDesignedV2WithSingleActiveController" classname="CatKnight.Tests.PlayMode.StoryIntroPlaybackTests" runstate="Runnable" seed="1833056424" result="Passed" start-time="2026-12-13 01:19:25Z" end-time="2026-12-13 01:19:25Z" duration="0.199199" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Trang chưa có nội dung khung chat.
+Saving results to: C:/Users/2311/AppData/LocalLow/DefaultCompany/datn\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

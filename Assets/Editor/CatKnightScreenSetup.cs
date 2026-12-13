@@ -146,23 +146,8 @@ namespace CatKnight.Editor
 
         private static GameObject CreateAudioPanel()
         {
-            var path = Prefabs + "AudioPanel.prefab";
-            if (AssetExists(path)) return RequiredAsset<GameObject>(path);
-            var root = Panel("AudioPanel", null, Vector2.zero, Vector2.one, new Color(0f, 0f, 0f, 0.8f));
-            var box = Panel("AudioBox", root, new Vector2(0.27f, 0.16f), new Vector2(0.73f, 0.84f), PanelColor);
-            Label("Title", box, "ÂM THANH", new Vector2(0.1f, 0.82f), new Vector2(0.9f, 0.96f), 42);
-            var toggle = CreateToggle(box);
-            Label("MusicLabel", box, "Nhạc", new Vector2(0.12f, 0.54f), new Vector2(0.35f, 0.64f), 28);
-            var music = CreateSlider("Music", box, new Vector2(0.38f, 0.54f), new Vector2(0.88f, 0.64f));
-            Label("SfxLabel", box, "Hiệu ứng", new Vector2(0.12f, 0.4f), new Vector2(0.35f, 0.5f), 28);
-            var sfx = CreateSlider("SFX", box, new Vector2(0.38f, 0.4f), new Vector2(0.88f, 0.5f));
-            var controller = root.gameObject.AddComponent<AudioPanelController>();
-            Assign(controller, "muteToggle", toggle, "musicSlider", music, "sfxSlider", sfx);
-            UnityEventTools.AddPersistentListener(toggle.onValueChanged, controller.SetMuted);
-            UnityEventTools.AddPersistentListener(music.onValueChanged, controller.SetMusicVolume);
-            UnityEventTools.AddPersistentListener(sfx.onValueChanged, controller.SetSfxVolume);
-            CreateButton("Close", box, "ĐÓNG", new Vector2(0.3f, 0.12f), new Vector2(0.7f, 0.28f));
-            return SavePrefab(root.gameObject, "AudioPanel");
+            // The authored layout is the source of truth; never regenerate a replacement UI.
+            return RequiredAsset<GameObject>(Prefabs + "AudioPanel.prefab");
         }
 
         private static GameObject CreateExitPanel()
@@ -237,7 +222,9 @@ namespace CatKnight.Editor
             UnityEventTools.AddPersistentListener(settings.onClick, controller.OpenAudio);
             UnityEventTools.AddPersistentListener(shortcut.onClick, controller.OpenAudio);
             UnityEventTools.AddPersistentListener(exit.onClick, controller.OpenExit);
-            UnityEventTools.AddPersistentListener(ChildButton(audioPanel, "AudioBox/Close").onClick, controller.CloseAudio);
+            var closeButton = ChildButton(audioPanel, "AudioBox/close-v2");
+            UnityEventTools.RemovePersistentListener(closeButton.onClick, audioPanel.GetComponent<AudioPanelController>().Close);
+            UnityEventTools.AddPersistentListener(closeButton.onClick, controller.CloseAudio);
             UnityEventTools.AddPersistentListener(ChildButton(exitPanel, "ExitBox/Cancel").onClick, controller.CancelExit);
             UnityEventTools.AddPersistentListener(ChildButton(exitPanel, "ExitBox/Confirm").onClick, controller.ConfirmExit);
             audioPanel.SetActive(false);
