@@ -1,0 +1,1911 @@
+fileFormatVersion: 2
+guid: 3532ed0ff8ad11144be463149e57364e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3984851176103128707
+    second: tit-map2_0
+  - first:
+      213: -981444293487670991
+    second: tit-map2_1
+  - first:
+      213: 1104949761938540848
+    second: tit-map2_2
+  - first:
+      213: 1467389534299592812
+    second: tit-map2_3
+  - first:
+      213: 3163222257396766949
+    second: tit-map2_4
+  - first:
+      213: 5196194267238624233
+    second: tit-map2_5
+  - first:
+      213: 9208841336536465821
+    second: tit-map2_6
+  - first:
+      213: 129813961435432061
+    second: tit-map2_7
+  - first:
+      213: -1340658150635217087
+    second: tit-map2_8
+  - first:
+      213: 4946523826611697040
+    second: tit-map2_9
+  - first:
+      213: -2641064160600375144
+    second: tit-map2_10
+  - first:
+      213: -7057083737616561159
+    second: tit-map2_11
+  - first:
+      213: -4246147731812067319
+    second: tit-map2_12
+  - first:
+      213: 7702800291397420179
+    second: tit-map2_13
+  - first:
+      213: -4641079313889980220
+    second: tit-map2_14
+  - first:
+      213: -7083055161713583973
+    second: tit-map2_15
+  - first:
+      213: 4318994367795448064
+    second: tit-map2_16
+  - first:
+      213: 3044395973499395377
+    second: tit-map2_17
+  - first:
+      213: 5957170301154211270
+    second: tit-map2_18
+  - first:
+      213: 7433097045725062572
+    second: tit-map2_19
+  - first:
+      213: 8003123392454854383
+    second: tit-map2_20
+  - first:
+      213: 4420584908427903236
+    second: tit-map2_21
+  - first:
+      213: 5235788023164432459
+    second: tit-map2_22
+  - first:
+      213: 8874772396994520917
+    second: tit-map2_23
+  - first:
+      213: 9161318675609009670
+    second: tit-map2_24
+  - first:
+      213: -2058422127965810108
+    second: tit-map2_25
+  - first:
+      213: 3588053166544849800
+    second: tit-map2_26
+  - first:
+      213: 4529701891568611378
+    second: tit-map2_27
+  - first:
+      213: 422488766086427834
+    second: tit-map2_28
+  - first:
+      213: -5285458187467887784
+    second: tit-map2_29
+  - first:
+      213: -8309288498673361887
+    second: tit-map2_30
+  - first:
+      213: -6405589906376426680
+    second: tit-map2_31
+  - first:
+      213: 4225289658325533548
+    second: tit-map2_32
+  - first:
+      213: -8364258788629815714
+    second: tit-map2_33
+  - first:
+      213: -8384636247583567611
+    second: tit-map2_34
+  - first:
+      213: -4421296862022298598
+    second: tit-map2_35
+  - first:
+      213: -4815020414061475819
+    second: tit-map2_36
+  - first:
+      213: -5502239363819732418
+    second: tit-map2_37
+  - first:
+      213: 8523688439371731591
+    second: tit-map2_38
+  - first:
+      213: 8997254467167479012
+    second: tit-map2_39
+  - first:
+      213: -2741461919524239629
+    second: tit-map2_40
+  - first:
+      213: -5127065582700686565
+    second: tit-map2_41
+  - first:
+      213: -16590776300636395
+    second: tit-map2_42
+  - first:
+      213: 3742315135233021663
+    second: tit-map2_43
+  - first:
+      213: -4099400703993094882
+    second: tit-map2_44
+  - first:
+      213: 769717780888906949
+    second: tit-map2_45
+  - first:
+      213: 6355187658315342899
+    second: tit-map2_46
+  - first:
+      213: -2813801554337651498
+    second: tit-map2_47
+  - first:
+      213: 4723699748325721683
+    second: tit-map2_48
+  - first:
+      213: -8303335130629348056
+    second: tit-map2_49
+  - first:
+      213: 9192246528080827535
+    second: tit-map2_50
+  - first:
+      213: -2333958817266884836
+    second: tit-map2_51
+  - first:
+      213: 5241201350807780628
+    second: tit-map2_52
+  - first:
+      213: -2174367858973847950
+    second: tit-map2_53
+  - first:
+      213: -3490092699016203784
+    second: tit-map2_54
+  - first:
+      213: 2157704116923239850
+    second: tit-map2_55
+  - first:
+      213: -8597535808726242354
+    second: tit-map2_56
+  - first:
+      213: 6688090108711255222
+    second: tit-map2_57
+  - first:
+      213: -9198308755232516233
+    second: tit-map2_58
+  - first:
+      213: 1044164680510284876
+    second: tit-map2_59
+  - first:
+      213: 816519110354092035
+    second: tit-map2_60
+  - first:
+      213: -8602272336371452119
+    second: tit-map2_61
+  - first:
+      213: 7608399395537372844
+    second: tit-map2_62
+  - first:
+      213: -2625395634605750316
+    second: tit-map2_63
+  - first:
+      213: 4027689105708057984
+    second: tit-map2_64
+  - first:
+      213: -3610658847209991658
+    second: tit-map2_65
+  - first:
+      213: 2664160214599995950
+    second: tit-map2_66
+  - first:
+      213: 7517303757458772058
+    second: tit-map2_67
+  - first:
+      213: 3550199167876422907
+    second: tit-map2_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tit-map2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 836
+        width: 421
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38eac6238090d4730800000000000000
+      internalID: 3984851176103128707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 369
+        width: 435
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13945df6d953162f0800000000000000
+      internalID: -981444293487670991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_2
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 837
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039cff644f1955f00800000000000000
+      internalID: 1104949761938540848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_3
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 837
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c689d03c1073d5410800000000000000
+      internalID: 1467389534299592812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_4
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 835
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e85eb532e506eb20800000000000000
+      internalID: 3163222257396766949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_5
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 843
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebedaac7279c1840800000000000000
+      internalID: 5196194267238624233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_6
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 809
+        width: 401
+        height: 419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d918031b7606ccf70800000000000000
+      internalID: 9208841336536465821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_7
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 419
+        width: 343
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74ce323c113dc100800000000000000
+      internalID: 129813961435432061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_8
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 0
+        width: 443
+        height: 779
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fd72ed386056de0800000000000000
+      internalID: -1340658150635217087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_9
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 698
+        width: 433
+        height: 554
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0953236663595a440800000000000000
+      internalID: 4946523826611697040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_10
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 803
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890466e832e095bd0800000000000000
+      internalID: -2641064160600375144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_11
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 836
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fbcd2d0bb3301e90800000000000000
+      internalID: -7057083737616561159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_12
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 803
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908d28d8227a215c0800000000000000
+      internalID: -4246147731812067319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_13
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 680
+        width: 35
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394c488cd08d5ea60800000000000000
+      internalID: 7702800291397420179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_14
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 651
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c09c2914f2979fb0800000000000000
+      internalID: -4641079313889980220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_15
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 542
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b989099abdee3bd90800000000000000
+      internalID: -7083055161713583973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_16
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 483
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0094c579e7620fb30800000000000000
+      internalID: 4318994367795448064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_17
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 457
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d9f0c020edf3a20800000000000000
+      internalID: 3044395973499395377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_18
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 429
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5bdc293de1ca250800000000000000
+      internalID: 5957170301154211270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_19
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 407
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5a27f716aa72760800000000000000
+      internalID: 7433097045725062572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_20
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 383
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe604e4b25ec01f60800000000000000
+      internalID: 8003123392454854383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_21
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 19
+        width: 409
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4014c4e8d82195d30800000000000000
+      internalID: 4420584908427903236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_22
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 353
+        width: 46
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40f5f7777149a840800000000000000
+      internalID: 5235788023164432459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_23
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 323
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557ec497976892b70800000000000000
+      internalID: 8874772396994520917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_24
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 324
+        width: 75
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60eb3d5fbca832f70800000000000000
+      internalID: 9161318675609009670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_25
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 333
+        width: 45
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4425bc80bf30f63e0800000000000000
+      internalID: -2058422127965810108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_26
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 347
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b0f1b38535bc130800000000000000
+      internalID: 3588053166544849800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_27
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 357
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230bc59fedbbcde30800000000000000
+      internalID: 4529701891568611378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_28
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 353
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4bc285b4bfcd500800000000000000
+      internalID: 422488766086427834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_29
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 349
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bebc438c746a6b0800000000000000
+      internalID: -5285458187467887784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_30
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 312
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12cd55c822a7fac80800000000000000
+      internalID: -8309288498673361887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_31
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 306
+        width: 57
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84bfa9d1be5ca17a0800000000000000
+      internalID: -6405589906376426680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_32
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 323
+        width: 7
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6300a5ce8e33aa30800000000000000
+      internalID: 4225289658325533548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_33
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 337
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ed74e82fe2ceb80800000000000000
+      internalID: -8364258788629815714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_34
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 304
+        width: 37
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501daeba1c9c3ab80800000000000000
+      internalID: -8384636247583567611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_35
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 345
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a149c94dde564a2c0800000000000000
+      internalID: -4421296862022298598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_36
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 320
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5188c99c17c9d2db0800000000000000
+      internalID: -4815020414061475819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_37
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 290
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e328a52637e14a3b0800000000000000
+      internalID: -5502239363819732418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_38
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 310
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7821bd4a9793a4670800000000000000
+      internalID: 8523688439371731591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_39
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 320
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e46055b44bacdc70800000000000000
+      internalID: 8997254467167479012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_40
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 21
+        width: 349
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f64f79b8ee54f9d0800000000000000
+      internalID: -2741461919524239629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_41
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 294
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b139ef2540109d8b0800000000000000
+      internalID: -5127065582700686565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_42
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 290
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5177d00e6ce05cff0800000000000000
+      internalID: -16590776300636395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_43
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 302
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6d121b9cf5fe330800000000000000
+      internalID: 3742315135233021663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_44
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 304
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d518e77c00c17c0800000000000000
+      internalID: -4099400703993094882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_45
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 288
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc6f2b5e369eaa00800000000000000
+      internalID: 769717780888906949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_46
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 284
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33425d60189223850800000000000000
+      internalID: 6355187658315342899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_47
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 296
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4234df46e53f8d0800000000000000
+      internalID: -2813801554337651498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_48
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 290
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3568e84d4e3fd8140800000000000000
+      internalID: 4723699748325721683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_49
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 258
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825e0df01b0a4cc80800000000000000
+      internalID: -8303335130629348056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_50
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 282
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f845312c38b619f70800000000000000
+      internalID: 9192246528080827535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_51
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 282
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f9a6052dc1c9fd0800000000000000
+      internalID: -2333958817266884836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_52
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 124
+        width: 259
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41df1370cdc7cb840800000000000000
+      internalID: 5241201350807780628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_53
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 95
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e46dad3f713d1e0800000000000000
+      internalID: -2174367858973847950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_54
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 93
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f174f97e23b09fc0800000000000000
+      internalID: -3490092699016203784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_55
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 107
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad8b9b5674b1fd10800000000000000
+      internalID: 2157704116923239850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_56
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 74
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbeb21dbba6fa880800000000000000
+      internalID: -8597535808726242354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_57
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 79
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcb983d48ed0dc50800000000000000
+      internalID: 6688090108711255222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_58
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 69
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777100efbea095080800000000000000
+      internalID: -9198308755232516233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_59
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 77
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4423d4ae3e9d7e00800000000000000
+      internalID: 1044164680510284876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_60
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 77
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30049f40ecbd45b00800000000000000
+      internalID: 816519110354092035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_61
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 71
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927f86903e69e9880800000000000000
+      internalID: -8602272336371452119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_62
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 54
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca64d4070f6769960800000000000000
+      internalID: 7608399395537372844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_63
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 64
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7867c8498b09bd0800000000000000
+      internalID: -2625395634605750316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_64
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 65
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085807be6e935e730800000000000000
+      internalID: 4027689105708057984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_65
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 33
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6125de698ec54edc0800000000000000
+      internalID: -3610658847209991658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_66
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 47
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2216ff899ff8f420800000000000000
+      internalID: 2664160214599995950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_67
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 47
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a501a0460f3d25860800000000000000
+      internalID: 7517303757458772058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tit-map2_68
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 26
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc592b5557d44130800000000000000
+      internalID: 3550199167876422907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tit-map2_0: 3984851176103128707
+      tit-map2_1: -981444293487670991
+      tit-map2_10: -2641064160600375144
+      tit-map2_11: -7057083737616561159
+      tit-map2_12: -4246147731812067319
+      tit-map2_13: 7702800291397420179
+      tit-map2_14: -4641079313889980220
+      tit-map2_15: -7083055161713583973
+      tit-map2_16: 4318994367795448064
+      tit-map2_17: 3044395973499395377
+      tit-map2_18: 5957170301154211270
+      tit-map2_19: 7433097045725062572
+      tit-map2_2: 1104949761938540848
+      tit-map2_20: 8003123392454854383
+      tit-map2_21: 4420584908427903236
+      tit-map2_22: 5235788023164432459
+      tit-map2_23: 8874772396994520917
+      tit-map2_24: 9161318675609009670
+      tit-map2_25: -2058422127965810108
+      tit-map2_26: 3588053166544849800
+      tit-map2_27: 4529701891568611378
+      tit-map2_28: 422488766086427834
+      tit-map2_29: -5285458187467887784
+      tit-map2_3: 1467389534299592812
+      tit-map2_30: -8309288498673361887
+      tit-map2_31: -6405589906376426680
+      tit-map2_32: 4225289658325533548
+      tit-map2_33: -8364258788629815714
+      tit-map2_34: -8384636247583567611
+      tit-map2_35: -4421296862022298598
+      tit-map2_36: -4815020414061475819
+      tit-map2_37: -5502239363819732418
+      tit-map2_38: 8523688439371731591
+      tit-map2_39: 8997254467167479012
+      tit-map2_4: 3163222257396766949
+      tit-map2_40: -2741461919524239629
+      tit-map2_41: -5127065582700686565
+      tit-map2_42: -16590776300636395
+      tit-map2_43: 3742315135233021663
+      tit-map2_44: -4099400703993094882
+      tit-map2_45: 769717780888906949
+      tit-map2_46: 6355187658315342899
+      tit-map2_47: -2813801554337651498
+      tit-map2_48: 4723699748325721683
+      tit-map2_49: -8303335130629348056
+      tit-map2_5: 5196194267238624233
+      tit-map2_50: 9192246528080827535
+      tit-map2_51: -2333958817266884836
+      tit-map2_52: 5241201350807780628
+      tit-map2_53: -2174367858973847950
+      tit-map2_54: -3490092699016203784
+      tit-map2_55: 2157704116923239850
+      tit-map2_56: -8597535808726242354
+      tit-map2_57: 6688090108711255222
+      tit-map2_58: -9198308755232516233
+      tit-map2_59: 1044164680510284876
+      tit-map2_6: 9208841336536465821
+      tit-map2_60: 816519110354092035
+      tit-map2_61: -8602272336371452119
+      tit-map2_62: 7608399395537372844
+      tit-map2_63: -2625395634605750316
+      tit-map2_64: 4027689105708057984
+      tit-map2_65: -3610658847209991658
+      tit-map2_66: 2664160214599995950
+      tit-map2_67: 7517303757458772058
+      tit-map2_68: 3550199167876422907
+      tit-map2_7: 129813961435432061
+      tit-map2_8: -1340658150635217087
+      tit-map2_9: 4946523826611697040
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
