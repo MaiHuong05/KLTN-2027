@@ -1,0 +1,1025 @@
+fileFormatVersion: 2
+guid: 7fe9f3d80cf87d440be2f9511208a652
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5945497183692605127
+    second: NhenCon_SpriteSheet_192x192_0
+  - first:
+      213: 8557263338026864272
+    second: NhenCon_SpriteSheet_192x192_1
+  - first:
+      213: -455336479390361330
+    second: NhenCon_SpriteSheet_192x192_2
+  - first:
+      213: 4794021872193180746
+    second: NhenCon_SpriteSheet_192x192_3
+  - first:
+      213: -3437484055686507907
+    second: NhenCon_SpriteSheet_192x192_4
+  - first:
+      213: 4403397435748830393
+    second: NhenCon_SpriteSheet_192x192_5
+  - first:
+      213: -4051763667398979643
+    second: NhenCon_SpriteSheet_192x192_6
+  - first:
+      213: 1278593096944130455
+    second: NhenCon_SpriteSheet_192x192_7
+  - first:
+      213: -6896126149807371624
+    second: NhenCon_SpriteSheet_192x192_8
+  - first:
+      213: -4560733986749334168
+    second: NhenCon_SpriteSheet_192x192_9
+  - first:
+      213: -5285641271416325102
+    second: NhenCon_SpriteSheet_192x192_10
+  - first:
+      213: -9083292195081334177
+    second: NhenCon_SpriteSheet_192x192_11
+  - first:
+      213: -6017461063082768937
+    second: NhenCon_SpriteSheet_192x192_12
+  - first:
+      213: 657772938214108588
+    second: NhenCon_SpriteSheet_192x192_13
+  - first:
+      213: 3113748538103019644
+    second: NhenCon_SpriteSheet_192x192_14
+  - first:
+      213: -9051421975780951599
+    second: NhenCon_SpriteSheet_192x192_15
+  - first:
+      213: 872746392208584132
+    second: NhenCon_SpriteSheet_192x192_16
+  - first:
+      213: -7693088008784081458
+    second: NhenCon_SpriteSheet_192x192_17
+  - first:
+      213: 5478151046875377067
+    second: NhenCon_SpriteSheet_192x192_18
+  - first:
+      213: -2066875677234958113
+    second: NhenCon_SpriteSheet_192x192_19
+  - first:
+      213: -1684035285275979910
+    second: NhenCon_SpriteSheet_192x192_20
+  - first:
+      213: -8678670147854884247
+    second: NhenCon_SpriteSheet_192x192_21
+  - first:
+      213: 2060796633519153549
+    second: NhenCon_SpriteSheet_192x192_22
+  - first:
+      213: 1573836992009859745
+    second: NhenCon_SpriteSheet_192x192_23
+  - first:
+      213: 66869290824731050
+    second: NhenCon_SpriteSheet_192x192_24
+  - first:
+      213: 6826538781811470695
+    second: NhenCon_SpriteSheet_192x192_25
+  - first:
+      213: 7626339854774668512
+    second: NhenCon_SpriteSheet_192x192_26
+  - first:
+      213: -756629977401111019
+    second: NhenCon_SpriteSheet_192x192_27
+  - first:
+      213: 3862827108308507120
+    second: NhenCon_SpriteSheet_192x192_28
+  - first:
+      213: -6683997999807455560
+    second: NhenCon_SpriteSheet_192x192_29
+  - first:
+      213: 2111399233936792153
+    second: NhenCon_SpriteSheet_192x192_30
+  - first:
+      213: -7749270550002021572
+    second: NhenCon_SpriteSheet_192x192_31
+  - first:
+      213: 4610270904864075156
+    second: NhenCon_SpriteSheet_192x192_32
+  - first:
+      213: -170830435394489128
+    second: NhenCon_SpriteSheet_192x192_33
+  - first:
+      213: 2765181820576864119
+    second: NhenCon_SpriteSheet_192x192_34
+  - first:
+      213: 1561270797109808586
+    second: NhenCon_SpriteSheet_192x192_35
+  - first:
+      213: 5914428746053219272
+    second: NhenCon_SpriteSheet_192x192_36
+  - first:
+      213: 7269186490704595008
+    second: NhenCon_SpriteSheet_192x192_37
+  - first:
+      213: 3751783178436102856
+    second: NhenCon_SpriteSheet_192x192_38
+  - first:
+      213: 3630237043859551269
+    second: NhenCon_SpriteSheet_192x192_39
+  - first:
+      213: -4785352668757307374
+    second: NhenCon_SpriteSheet_192x192_40
+  - first:
+      213: 2941708635955156990
+    second: NhenCon_SpriteSheet_192x192_41
+  - first:
+      213: -412521662627618987
+    second: NhenCon_SpriteSheet_192x192_42
+  - first:
+      213: -7266457706054442178
+    second: NhenCon_SpriteSheet_192x192_43
+  - first:
+      213: 7030872205082465031
+    second: NhenCon_SpriteSheet_192x192_44
+  - first:
+      213: -7228674466797407355
+    second: NhenCon_SpriteSheet_192x192_45
+  - first:
+      213: -2611694975994066566
+    second: NhenCon_SpriteSheet_192x192_46
+  - first:
+      213: -7947400861034351364
+    second: NhenCon_SpriteSheet_192x192_47
+  - first:
+      213: 8892811744310414088
+    second: NhenCon_SpriteSheet_192x192_48
+  - first:
+      213: -1286988795078916117
+    second: NhenCon_SpriteSheet_192x192_49
+  - first:
+      213: 6433718064225334853
+    second: NhenCon_SpriteSheet_192x192_50
+  - first:
+      213: 4703469889212300708
+    second: NhenCon_SpriteSheet_192x192_51
+  - first:
+      213: -3169108653263105806
+    second: NhenCon_SpriteSheet_192x192_52
+  - first:
+      213: -6347325468091558985
+    second: NhenCon_SpriteSheet_192x192_53
+  - first:
+      213: -7450720159232003448
+    second: NhenCon_SpriteSheet_192x192_54
+  - first:
+      213: 1609827328674016376
+    second: NhenCon_SpriteSheet_192x192_55
+  - first:
+      213: -4026627668784071418
+    second: NhenCon_SpriteSheet_192x192_56
+  - first:
+      213: -8438974256500857038
+    second: NhenCon_SpriteSheet_192x192_57
+  - first:
+      213: 6064121883474217652
+    second: NhenCon_SpriteSheet_192x192_58
+  - first:
+      213: -3024117748056969915
+    second: NhenCon_SpriteSheet_192x192_59
+  - first:
+      213: -95246792617659582
+    second: NhenCon_SpriteSheet_192x192_60
+  - first:
+      213: 8757647897225147832
+    second: NhenCon_SpriteSheet_192x192_61
+  - first:
+      213: 3530032255455849831
+    second: NhenCon_SpriteSheet_192x192_62
+  - first:
+      213: -4492815780172167784
+    second: NhenCon_SpriteSheet_192x192_63
+  - first:
+      213: -7454886113839777471
+    second: NhenCon_SpriteSheet_192x192_64
+  - first:
+      213: 1148819994195506417
+    second: NhenCon_SpriteSheet_192x192_65
+  - first:
+      213: -3582609582146984737
+    second: NhenCon_SpriteSheet_192x192_66
+  - first:
+      213: -3757883301726108
+    second: NhenCon_SpriteSheet_192x192_67
+  - first:
+      213: -831263821874890122
+    second: NhenCon_SpriteSheet_192x192_68
+  - first:
+      213: 1872906491718569383
+    second: NhenCon_SpriteSheet_192x192_69
+  - first:
+      213: 8361436012789170932
+    second: NhenCon_SpriteSheet_192x192_70
+  - first:
+      213: -2841338572107500666
+    second: NhenCon_SpriteSheet_192x192_71
+  - first:
+      213: 5494720315818008860
+    second: NhenCon_SpriteSheet_192x192_72
+  - first:
+      213: -3350713169808405594
+    second: NhenCon_SpriteSheet_192x192_73
+  - first:
+      213: -481469826376453072
+    second: NhenCon_SpriteSheet_192x192_74
+  - first:
+      213: -4864490940407892964
+    second: NhenCon_SpriteSheet_192x192_75
+  - first:
+      213: -9011142154613332640
+    second: NhenCon_SpriteSheet_192x192_76
+  - first:
+      213: 7414796236353679344
+    second: NhenCon_SpriteSheet_192x192_77
+  - first:
+      213: 8191479339376686553
+    second: NhenCon_SpriteSheet_192x192_78
+  - first:
+      213: 2258617543529911592
+    second: NhenCon_SpriteSheet_192x192_79
+  - first:
+      213: 5944825862848053882
+    second: NhenCon_SpriteSheet_192x192_80
+  - first:
+      213: 3986936655110469631
+    second: NhenCon_SpriteSheet_192x192_81
+  - first:
+      213: -844803959839397991
+    second: NhenCon_SpriteSheet_192x192_82
+  - first:
+      213: 271367086776950452
+    second: NhenCon_SpriteSheet_192x192_83
+  - first:
+      213: 9033374138175094833
+    second: NhenCon_SpriteSheet_192x192_84
+  - first:
+      213: -3447031054110592412
+    second: NhenCon_SpriteSheet_192x192_85
+  - first:
+      213: -5428347112861081442
+    second: NhenCon_SpriteSheet_192x192_86
+  - first:
+      213: -4773317686457215459
+    second: NhenCon_SpriteSheet_192x192_87
+  - first:
+      213: -7836687906914982961
+    second: NhenCon_SpriteSheet_192x192_88
+  - first:
+      213: -6866753481369117943
+    second: NhenCon_SpriteSheet_192x192_89
+  - first:
+      213: 7995232640855821167
+    second: NhenCon_SpriteSheet_192x192_90
+  - first:
+      213: 399364563731147409
+    second: NhenCon_SpriteSheet_192x192_91
+  - first:
+      213: 9038697859892218452
+    second: NhenCon_SpriteSheet_192x192_92
+  - first:
+      213: 1566299366263902297
+    second: NhenCon_SpriteSheet_192x192_93
+  - first:
+      213: -9111900947321273857
+    second: NhenCon_SpriteSheet_192x192_94
+  - first:
+      213: -319023956604543070
+    second: NhenCon_SpriteSheet_192x192_95
+  - first:
+      213: 8873057972396790259
+    second: NhenCon_SpriteSheet_192x192_96
+  - first:
+      213: 1054393781851278441
+    second: NhenCon_SpriteSheet_192x192_97
+  - first:
+      213: 6542532949932615975
+    second: NhenCon_SpriteSheet_192x192_98
+  - first:
+      213: 4662567095684061419
+    second: NhenCon_SpriteSheet_192x192_99
+  - first:
+      213: -9089782650599973541
+    second: NhenCon_SpriteSheet_192x192_100
+  - first:
+      213: 4773696180694305069
+    second: NhenCon_SpriteSheet_192x192_101
+  - first:
+      213: -4309789955511286138
+    second: NhenCon_SpriteSheet_192x192_102
+  - first:
+      213: 404701770238462210
+    second: NhenCon_SpriteSheet_192x192_103
+  - first:
+      213: -5788941918288316407
+    second: NhenCon_SpriteSheet_192x192_104
+  - first:
+      213: -2555888849707660599
+    second: NhenCon_SpriteSheet_192x192_105
+  - first:
+      213: -9097080181462635618
+    second: NhenCon_SpriteSheet_192x192_106
+  - first:
+      213: 3103551291073928836
+    second: NhenCon_SpriteSheet_192x192_107
+  - first:
+      213: -1928906160691445158
+    second: NhenCon_SpriteSheet_192x192_108
+  - first:
+      213: 1628197971728839510
+    second: NhenCon_SpriteSheet_192x192_109
+  - first:
+      213: -7891858205990090911
+    second: NhenCon_SpriteSheet_192x192_110
+  - first:
+      213: 7372266231656168264
+    second: NhenCon_SpriteSheet_192x192_111
+  - first:
+      213: -480669116674813009
+    second: NhenCon_SpriteSheet_192x192_112
+  - first:
+      213: 2313896138757838368
+    second: NhenCon_SpriteSheet_192x192_113
+  - first:
+      213: 6375566658596981837
+    second: NhenCon_SpriteSheet_192x192_114
+  - first:
+      213: 2676097139812275990
+    second: NhenCon_SpriteSheet_192x192_115
+  - first:
+      213: 1555132920898526796
+    second: NhenCon_SpriteSheet_192x192_116
+  - first:
+      213: -1589647436955082471
+    second: NhenCon_SpriteSheet_192x192_117
+  - first:
+      213: -5395045047286775724
+    second: NhenCon_SpriteSheet_192x192_118
+  - first:
+      213: -5229043374831872768
+    second: NhenCon_SpriteSheet_192x192_119
+  - first:
+      213: 915794591802282864
+    second: NhenCon_SpriteSheet_192x192_120
+  - first:
+      213: -5014195111690211758
+    second: NhenCon_SpriteSheet_192x192_121
+  - first:
+      213: 3635604118883115947
+    second: NhenCon_SpriteSheet_192x192_122
+  - first:
+      213: 948032569518343292
+    second: NhenCon_SpriteSheet_192x192_123
+  - first:
+      213: 4175191467989874560
+    second: NhenCon_SpriteSheet_192x192_124
+  - first:
+      213: 1224628254540123656
+    second: NhenCon_SpriteSheet_192x192_125
+  - first:
+      213: -5783346369533880325
+    second: NhenCon_SpriteSheet_192x192_126
+  - first:
+      213: -6966651651750302279
+    second: NhenCon_SpriteSheet_192x192_127
+  - first:
+      213: 5449323102831201408
+    second: NhenCon_SpriteSheet_192x192_128
+  - first:
+      213: -3839348303562905299
+    second: NhenCon_SpriteSheet_192x192_129
+  - first:
+      213: 6605726110428867117
+    second: NhenCon_SpriteSheet_192x192_130
+  - first:
+      213: -1557700381601797806
+    second: NhenCon_SpriteSheet_192x192_131
+  - first:
+      213: -5105358968704669862
+    second: NhenCon_SpriteSheet_192x192_132
+  - first:
+      213: 9150300704027869570
+    second: NhenCon_SpriteSheet_192x192_133
+  - first:
+      213: 4836348478414812440
+    second: NhenCon_SpriteSheet_192x192_134
+  - first:
+      213: -2769726715823634101
+    second: NhenCon_SpriteSheet_192x192_135
+  - first:
+      213: -8872168572945889319
+    second: NhenCon_SpriteSheet_192x192_136
+  - first:
+      213: 2463062453317141224
+    second: NhenCon_SpriteSheet_192x192_137
+  - first:
+      213: 7000775554582651571
+    second: NhenCon_SpriteSheet_192x192_138
+  - first:
+      213: -5988345158662684828
+    second: NhenCon_SpriteSheet_192x192_139
+  - first:
+      213: -3641325250769738052
+    second: NhenCon_SpriteSheet_192x192_140
+  - first:
+      213: -1829314509696012333
+    second: NhenCon_SpriteSheet_192x192_141
+  - first:
+      213: -533245031623029688
+    second: NhenCon_SpriteSheet_192x192_142
+  - first:
+      213: -5118706193698862835
+    second: NhenCon_SpriteSheet_192x192_143
+  - first:
+      213: 6186365463232363792
+    second: NhenCon_SpriteSheet_192x192_144
+  - first:
+      213: -1076070317303591085
+    second: NhenCon_SpriteSheet_192x192_145
+  - first:
+      213: 3402504794616802656
+    second: NhenCon_SpriteSheet_192x192_146
+  - first:
+      213: -1137104530318399163
+    second: NhenCon_SpriteSheet_192x192_147
+  - first:
+      213: -6586852844516152293
+    second: NhenCon_SpriteSheet_192x192_148
+  - first:
+      213: 7859125867463664094
+    second: NhenCon_SpriteSheet_192x192_149
+  - first:
+      213: 7395030526931834195
+    second: NhenCon_SpriteSheet_192x192_150
+  - first:
+      213: 9061567996099389688
+    second: NhenCon_SpriteSheet_192x192_151
+  - first:
+      213: 211523802581807726
+    second: NhenCon_SpriteSheet_192x192_152
+  - first:
+      213: 372567541657056927
+    second: NhenCon_SpriteSheet_192x192_153
+  - first:
+      213: -5400862028790390975
+    second: NhenCon_SpriteSheet_192x192_154
+  - first:
+      213: -7230435486084473393
+    second: NhenCon_SpriteSheet_192x192_155
+  - first:
+      213: 6118689252811562139
+    second: NhenCon_SpriteSheet_192x192_156
+  - first:
+      213: 2321871688421393730
+    second: NhenCon_SpriteSheet_192x192_157
+  - first:
+      213: -3642180151670350806
+    second: NhenCon_SpriteSheet_192x192_158
+  - first:
+      213: 8333683575780307605
+    second: NhenCon_SpriteSheet_192x192_159
+  - first:
+      213: -4559459239844399873
+    second: NhenCon_SpriteSheet_192x192_160
+  - first:
+      213: 4721557660082124361
+    second: NhenCon_SpriteSheet_192x192_161
+  - first:
+      213: -4783934151378700926
+    second: NhenCon_SpriteSheet_192x192_162
+  - first:
+      213: -9123131851171354426
+    second: NhenCon_SpriteSheet_192x192_163
+  - first:
+      213: 7847889295021843604
+    second: NhenCon_SpriteSheet_192x192_164
+  - first:
+      213: 743793522056707408
+    second: NhenCon_SpriteSheet_192x192_165
+  - first:
+      213: -4258896003365496571
+    second: NhenCon_SpriteSheet_192x192_166
+  - first:
+      213: 9037507961856864091
+    second: NhenCon_SpriteSheet_192x192_167
+  - first:
+      213: -5364071637938845935
+    second: NhenCon_SpriteSheet_192x192_168
+  - first:
+      213: -2986600676982867269
+    second: NhenCon_SpriteSheet_192x192_169
+  - first:
+      213: -7092991738703148617
+    second: NhenCon_SpriteSheet_192x192_170
+  - first:
+      213: 2362726284442307817
+    second: NhenCon_SpriteSheet_192x192_171
+  - first:
+      213: -7388012627826969917
+    second: NhenCon_SpriteSheet_192x192_172
+  - first:
+      213: 8821037214873326716
+    second: NhenCon_SpriteSheet_192x192_173
+  - first:
+      213: 6743596026461203169
+    second: NhenCon_SpriteSheet_192x192_174
+  - first:
+      213: 7182753819574089622
+    second: NhenCon_SpriteSheet_192x192_175
+  - first:
+      213: 9044285528079629910
+    second: NhenCon_SpriteSheet_192x192_176
+  - first:
+      213: 9177167785970283701
+    second: NhenCon_SpriteSheet_192x192_177
+  - first:
+      213: 3316094202479911659
+    second: NhenCon_SpriteSheet_192x192_178
+  - first:
+      213: 8420515852457547584
+    second: NhenCon_SpriteSheet_192x192_179
+  - first:
+      213: -5578023157751462354
+    second: NhenCon_SpriteSheet_192x192_180
+  - first:
+      213: 3423016509897790190
+    second: NhenCon_SpriteSheet_192x192_181
+  - first:
+      213: 6043769508817870972
+    second: NhenCon_SpriteSheet_192x192_182
+  - first:
+      213: -3344645224319544394
+    second: NhenCon_SpriteSheet_192x192_183
+  - first:
+      213: -4759528546815491204
+    second: NhenCon_SpriteSheet_192x192_184
+  - first:
+      213: -6273271479413328090
+    second: NhenCon_SpriteSheet_192x192_185
+  - first:
+      213: -9102883778495100563
+    second: NhenCon_SpriteSheet_192x192_186
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939bae0efc95d7da0800000000000000
+      internalID: -5945497183692605127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e8098eaa181c670800000000000000
+      internalID: 8557263338026864272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0919ac62e15ea9f0800000000000000
+      internalID: -455336479390361330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4417813e79c78240800000000000000
+      internalID: 4794021872193180746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d729cb3c67a9b40d0800000000000000
+      internalID: -3437484055686507907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcccaa33a20c1d30800000000000000
+      internalID: 4403397435748830393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf89d2696e35c7c0800000000000000
+      internalID: -4051763667398979643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_7
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7991f9bb5a97eb110800000000000000
+      internalID: 1278593096944130455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_8
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a0372ddc90c40a0800000000000000
+      internalID: -6896126149807371624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_9
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d31c45a9405b0c0800000000000000
+      internalID: -4560733986749334168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21cf517a441a5a6b0800000000000000
+      internalID: -5285641271416325102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_11
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f525919bfd9a1f180800000000000000
+      internalID: -9083292195081334177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_12
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d505358b0fad7ca0800000000000000
+      internalID: -6017461063082768937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_13
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caded159001e02900800000000000000
+      internalID: 657772938214108588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NhenCon_SpriteSheet_192x192_14
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78b58d4cc1463b20800000000000000
+      internalID: 3113748538103019644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: aa9657c0caf95fb4fb66a8f6501bf420
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":192.0,"y":192.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      NhenCon_SpriteSheet_192x192_0: -5945497183692605127
+      NhenCon_SpriteSheet_192x192_1: 8557263338026864272
+      NhenCon_SpriteSheet_192x192_10: -5285641271416325102
+      NhenCon_SpriteSheet_192x192_11: -9083292195081334177
+      NhenCon_SpriteSheet_192x192_12: -6017461063082768937
+      NhenCon_SpriteSheet_192x192_13: 657772938214108588
+      NhenCon_SpriteSheet_192x192_14: 3113748538103019644
+      NhenCon_SpriteSheet_192x192_2: -455336479390361330
+      NhenCon_SpriteSheet_192x192_3: 4794021872193180746
+      NhenCon_SpriteSheet_192x192_4: -3437484055686507907
+      NhenCon_SpriteSheet_192x192_5: 4403397435748830393
+      NhenCon_SpriteSheet_192x192_6: -4051763667398979643
+      NhenCon_SpriteSheet_192x192_7: 1278593096944130455
+      NhenCon_SpriteSheet_192x192_8: -6896126149807371624
+      NhenCon_SpriteSheet_192x192_9: -4560733986749334168
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
