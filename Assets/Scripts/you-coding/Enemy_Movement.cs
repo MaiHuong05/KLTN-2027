@@ -5,87 +5,83 @@ namespace CatKnight
     public class Enemy_Movement : MonoBehaviour
     {
         public float speed;
+        public float attackRange = 2;
+        public float attackCooldown = 2;
+        public float playerDetectRange = 5;
+        public Transform detectionPoint;
+        public LayerMask playerLayer;
+
+        private float nextAttackTime;
+        private EnemyState enemyState;
         private Rigidbody2D rb;
-        private Transform player;
-        private int facingDirection = -1;
-        private  Animator animator;
-        private EnemyState enemyState, newState;
+        private Animator animator;
 
         void Start()
         {
-            
             rb = GetComponent<Rigidbody2D>();
             animator = GetComponent<Animator>();
             ChangeState(EnemyState.Idle);
         }
 
-        void Update()
+        void FixedUpdate()
         {
-            if (enemyState == EnemyState.Chasing)
+            if (enemyState == EnemyState.Attacking)
             {
-                if (player.position.x > transform.position.x && facingDirection == -1
-                || player.position.x < transform.position.x && facingDirection == 1)
-                {
-                    Flip();
-                }
-                Vector2 direction = (player.position - transform.position).normalized;
-                rb.linearVelocity = direction * speed;
-            }
-
-        }
-
-        void Flip()
-        {
-            facingDirection *= -1;
-            transform.localScale = new Vector3(transform.localScale.x * -1, transform.localScale.y, transform.localScale.z);
-        }
-
-        void OnTriggerEnter2D(Collider2D collision)
-        {
-            if (collision.gameObject.tag == "Player")
-            {
-                if (player == null)
-                {
-                    player = collision.transform;
-
-                }
-                ChangeState(EnemyState.Chasing);
-            }
-        }
-
-        void OnTriggerExit2D(Collider2D collision)
-        {
-            if (!collision.CompareTag("Player"))
+                rb.linearVelocity = Vector2.zero;
                 return;
+            }
+
+            Collider2D target = Physics2D.OverlapCircle(detectionPoint.position, playerDetectRange, playerLayer);
+            if (target == null)
+            {
+                rb.linearVelocity = Vector2.zero;
+                ChangeState(EnemyState.Idle);
+                return;
+            }
+
+            Vector2 offset = (Vector2)target.transform.position - rb.position;
+            Vector3 scale = transform.localScale;
+            if (offset.x * scale.x < 0)
+                transform.localScale = new Vector3(-scale.x, scale.y, scale.z);
+
+            if (offset.magnitude > attackRange)
+            {
+                ChangeState(EnemyState.Chasing);
+                rb.linearVelocity = offset.normalized * speed;
+                return;
+            }
 
             rb.linearVelocity = Vector2.zero;
-            ChangeState(EnemyState.Idle);
+            if (Time.time < nextAttackTime)
+            {
+                ChangeState(EnemyState.Idle);
+                return;
+            }
+
+            nextAttackTime = Time.time + attackCooldown;
+            ChangeState(EnemyState.Attacking);
+        }
+
+        // Called by the final animation event, even when the swing misses.
+        public void FinishAttack()
+        {
+            if (enemyState == EnemyState.Attacking)
+                ChangeState(EnemyState.Idle);
         }
 
         void ChangeState(EnemyState newState)
         {
-            switch (enemyState)
-            {
-                case EnemyState.Idle:
-                    animator.SetBool("isIdle", false);
-                    break;
-                case EnemyState.Chasing:
-                    animator.SetBool("isChasing", false);
-                    break;
-               
-            }
             enemyState = newState;
+            animator.SetBool("isIdle", newState == EnemyState.Idle);
+            animator.SetBool("isChasing", newState == EnemyState.Chasing);
+            animator.SetBool("isAttacking", newState == EnemyState.Attacking);
+        }
 
-            switch (enemyState)
-            {
-                case EnemyState.Idle:
-                    animator.SetBool("isIdle", true);
-                    break;
-                case EnemyState.Chasing:
-                    animator.SetBool("isChasing", true);
-                    break;
-            
-            }
+        private void OnDrawGizmosSelected()
+        {
+            if (detectionPoint == null) return;
+            Gizmos.color = Color.red;
+            Gizmos.DrawWireSphere(detectionPoint.position, playerDetectRange);
         }
     }
 
@@ -93,5 +89,6 @@ namespace CatKnight
     {
         Idle,
         Chasing,
+        Attacking
     }
 }

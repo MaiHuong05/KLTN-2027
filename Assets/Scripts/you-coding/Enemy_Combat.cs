@@ -5,13 +5,31 @@ namespace CatKnight
     public class Enemy_Combat : MonoBehaviour
     {
         public int damage = 10;
-        // Start is called once before the first execution of Update after the MonoBehaviour is created
-        void OnCollisionEnter2D(Collision2D collision)
+        public Transform attackPoint;
+        public float weaponRange;
+        public float KnockbackForce;
+        public LayerMask playerLayer;
+        public float stunTime;
+
+        // Animation event on the impact frame of crep-bongma-atack.
+        public void attack()
         {
-            if(collision.gameObject.tag == "Player")
+            // foreach (Collider2D hit in Physics2D.OverlapCircleAll(attackPoint.position, weaponRange, playerLayer))
+            // {
+            //     PlayerHealth health = hit.GetComponentInParent<PlayerHealth>();
+            //     if (health == null) continue;
+            //     health.ChangeHealth(-damage);
+            //     health.Knockback(attackPoint);
+            //     return;
+            // }
+            Collider2D[] hits = Physics2D.OverlapCircleAll(attackPoint.position, weaponRange, playerLayer);
+
+            if (hits.Length > 0)
             {
-                collision.gameObject.GetComponent<PlayerHealth>().ChangeHealth(-damage);
+                hits[0].GetComponent<PlayerHealth>().ChangeHealth(-damage);
+                hits[0].GetComponent<PlayerMovement>().Knockback(transform, KnockbackForce, stunTime);
             }
+
         }
     }
 }

@@ -996,9 +996,9 @@ GameObject:
   - component: {fileID: 112920953}
   - component: {fileID: 112920952}
   - component: {fileID: 112920951}
-  - component: {fileID: 112920956}
-  - component: {fileID: 112920957}
   - component: {fileID: 112920958}
+  - component: {fileID: 112920957}
+  - component: {fileID: 112920956}
   m_Layer: 0
   m_Name: crep-bongma
   m_TagString: Crep
@@ -1160,10 +1160,12 @@ Transform:
   m_GameObject: {fileID: 112920950}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.44, y: -2.55, z: 0}
+  m_LocalPosition: {x: -3.12, y: -1.18, z: 0}
   m_LocalScale: {x: -1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1101474258}
+  - {fileID: 1355648971}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &112920956
@@ -1179,6 +1181,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: CatKnight.Runtime::CatKnight.Enemy_Combat
   damage: 10
+  attackPoint: {fileID: 1101474258}
+  weaponRange: 1.2
+  KnockbackForce: 10
+  playerLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  stunTime: 0
 --- !u!114 &112920957
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1191,7 +1200,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cbc9326efe88a3c41a2294f1b835059a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: CatKnight.Runtime::CatKnight.Enemy_Movement
-  speed: 3
+  speed: 2
+  attackRange: 1.5
+  attackCooldown: 2
+  playerDetectRange: 5
+  detectionPoint: {fileID: 1355648971}
+  playerLayer:
+    serializedVersion: 2
+    m_Bits: 64
 --- !u!58 &112920958
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -1226,8 +1242,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 4.566865, y: -0.13044024}
-  m_Radius: 5.862348
+  m_Offset: {x: 1.9449596, y: -0.13044024}
+  m_Radius: 3.2404423
 --- !u!1 &298626420
 GameObject:
   m_ObjectHideFlags: 0
@@ -2388,7 +2404,7 @@ Tilemap:
       - {fileID: 6390647827179591045, guid: d287af21758f458439c84a7761585a72, type: 3}
       - {fileID: -5304205338187861626, guid: d287af21758f458439c84a7761585a72, type: 3}
       - {fileID: 65037300474577770, guid: d287af21758f458439c84a7761585a72, type: 3}
-      m_AnimationSpeed: 5
+      m_AnimationSpeed: 5.0000005
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 14, y: 2, z: 0}
@@ -2693,6 +2709,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1101474257
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1101474258}
+  m_Layer: 0
+  m_Name: AttackPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1101474258
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1101474257}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.26, y: -0.55, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 112920955}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1158169133
 GameObject:
   m_ObjectHideFlags: 0
@@ -2742,7 +2789,8 @@ GameObject:
   - component: {fileID: 1251457140}
   - component: {fileID: 1251457144}
   - component: {fileID: 1251457145}
-  m_Layer: 0
+  - component: {fileID: 1251457146}
+  m_Layer: 6
   m_Name: player
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -2792,6 +2840,7 @@ MonoBehaviour:
   rb: {fileID: 1251457139}
   anim: {fileID: 1251457144}
   facingDirection: 1
+  playerCombat: {fileID: 1251457146}
 --- !u!70 &1251457141
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -2941,6 +2990,50 @@ MonoBehaviour:
   currentHealth: 20
   healthText: {fileID: 358794796}
   healthAnimator: {fileID: 358794798}
+--- !u!114 &1251457146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1251457138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a82aa50fc45180409ebac929bb0ae13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CatKnight.Runtime::CatKnight.Player_Combat
+  anim: {fileID: 1251457144}
+--- !u!1 &1355648970
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1355648971}
+  m_Layer: 0
+  m_Name: DetectionPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1355648971
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1355648970}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.8, y: -0.42, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 112920955}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1519850935
 GameObject:
   m_ObjectHideFlags: 0
