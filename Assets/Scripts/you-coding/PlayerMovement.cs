@@ -17,10 +17,16 @@ namespace CatKnight
         private bool isKnockbacked;
 
         public Player_Combat playerCombat;
+        private InputAction attackAction;
+
+        private void Awake()
+        {
+            attackAction = InputSystem.actions.FindAction("Player/Attack", true);
+        }
 
         private void Update()
         {
-            if(Input.GetButtonDown("Attack"))
+            if (attackAction.WasPressedThisFrame())
             {
                 playerCombat.Attack();
             }

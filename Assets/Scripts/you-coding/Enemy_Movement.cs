@@ -23,8 +23,12 @@ namespace CatKnight
             ChangeState(EnemyState.Idle);
         }
 
+      
         void FixedUpdate()
         {
+            if (enemyState == EnemyState.Knockback)
+                return;
+
             if (enemyState == EnemyState.Attacking)
             {
                 rb.linearVelocity = Vector2.zero;
@@ -69,12 +73,13 @@ namespace CatKnight
                 ChangeState(EnemyState.Idle);
         }
 
-        void ChangeState(EnemyState newState)
+        public void ChangeState(EnemyState newState)
         {
             enemyState = newState;
             animator.SetBool("isIdle", newState == EnemyState.Idle);
             animator.SetBool("isChasing", newState == EnemyState.Chasing);
             animator.SetBool("isAttacking", newState == EnemyState.Attacking);
+            animator.SetBool("isKnockback", newState == EnemyState.Knockback);
         }
 
         private void OnDrawGizmosSelected()
@@ -89,6 +94,7 @@ namespace CatKnight
     {
         Idle,
         Chasing,
-        Attacking
+        Attacking,
+        Knockback
     }
 }
